@@ -1,0 +1,10 @@
+{
+  "appId": "com.pushpwa.app",
+  "appName": "PushPWA",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false
+    }
+  }
+}
